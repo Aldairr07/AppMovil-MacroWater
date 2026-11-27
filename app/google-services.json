@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105948438309",
+    "project_id": "multistorealdair1001",
+    "storage_bucket": "multistorealdair1001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105948438309:android:a508448f3f23fb340404cc",
+        "android_client_info": {
+          "package_name": "com.example.multistoreapp1001"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuGsfaGrL_VDZMjI98JMQbBzT7Q1fPxW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
